@@ -38,11 +38,19 @@ affiliated company).
 
 ## Assets (binary files)
 
-The two seal PNGs under `assets/` are included in the git push (optimized
-480px copies, ~360–400 KB each). The HTML references them by filename:
-`assets/solomon-kin-seal.png` and `assets/solomon-kin-japan-seal.png`.
-Source originals: `~/workspace/email/gmail/solomon-kin-logo/solomon-kin-seal.png`
-and `~/workspace/goals/solomon-kin-japan-branch-expansion/files/solomon-kin-japan-seal.png`.
+The HTML references the two seal PNGs by filename:
+`assets/solomon-kin-seal.png` and `assets/solomon-kin-japan-seal.png`
+(optimized 480px copies, ~360–400 KB each, staged locally in
+`~/workspace/solomon-kin-llc-site/assets/`).
+
+⚠️ **Still owed:** the PNGs are **not yet in this repo**. The connector's
+`push-files` path accepts UTF-8 text only and rejected the PNGs
+("snapshot file `assets/solomon-kin-seal.png` is not UTF-8"), and no git
+credentials are stored on the build machine for a direct binary push.
+Upload both PNGs via the GitHub web UI (Add file → Upload files) into
+`assets/`, keeping the exact filenames above. Source originals:
+`~/workspace/email/gmail/solomon-kin-logo/solomon-kin-seal.png` and
+`~/workspace/goals/solomon-kin-japan-branch-expansion/files/solomon-kin-japan-seal.png`.
 
 ## Preview
 
@@ -66,11 +74,15 @@ Cutover replaces the forward with this site. Nothing below has been done.
 
 1. [ ] Neo reviews and approves this site build.
 2. [x] Repo `SKRS-ai/solomon-kin-llc` created (public) — Dec 25, 2026.
-3. [x] All files pushed (HTML, CSS, README, both `assets/*.png` seals) —
-       Dec 25, 2026. `CNAME` held back on purpose until step 5/cutover.
-4. [ ] GitHub Pages enabled (main / root); preview live at
-       https://skrs-ai.github.io/solomon-kin-llc/ — custom domain step comes
-       at cutover with the `CNAME` file.
+3. [x] Text files pushed — Dec 25, 2026 (remote commit `5d7dddf`:
+       README, styles.css, all six HTML pages). `CNAME` held back on
+       purpose until cutover. ⚠️ The two `assets/*.png` seals are NOT
+       pushed yet — see the Assets section above.
+4. [ ] GitHub Pages enabled (main / root) — **not yet enabled**: the
+       GitHub CLI/connector exposes no Pages action, so this needs the
+       repo's Settings → Pages page (web UI). Preview URL once enabled:
+       https://skrs-ai.github.io/solomon-kin-llc/ — custom domain step
+       comes at cutover with the `CNAME` file.
 5. [ ] At IONOS (domain solomonkinllc.com): **remove the forwarding** to
        solomonkinrecords.com.
 6. [ ] At IONOS DNS for solomonkinllc.com:
