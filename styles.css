@@ -29,6 +29,9 @@ header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line)
 .brand .bname{font-size:22px;font-weight:800;color:var(--ink);line-height:1.05;letter-spacing:.2px}
 .brand .bsub{font-size:10.5px;letter-spacing:2.6px;color:var(--bronze2);text-transform:uppercase;font-weight:700;margin-top:3px}
 nav{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:3px;color:var(--ink);font-size:20px;line-height:1;padding:9px 13px;cursor:pointer;flex:none}
+.nav-toggle:hover{border-color:var(--bronze);color:var(--bronze2)}
+img,video,iframe,table{max-width:100%}
 nav a{text-decoration:none;font-size:13px;font-weight:700;letter-spacing:1px;color:var(--ink2);text-transform:uppercase}
 nav a:hover,nav a.on{color:var(--bronze2)}
 .cta-btn{background:var(--ink);color:#fff!important;padding:11px 18px;border-radius:3px}
@@ -145,4 +148,28 @@ footer .fbrand img{width:46px;height:46px;object-fit:contain}
   .phead h1{font-size:32px}
   .contact-box{padding:30px 22px}
   nav{gap:14px}
+}
+@media(max-width:860px){
+  .nav-toggle{display:inline-block}
+  header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;padding:8px 28px 14px;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(20,24,29,.12);z-index:60}
+  header nav.open{display:flex}
+  header nav a{padding:11px 0;border-bottom:1px solid var(--line)}
+  header nav a:last-child{border-bottom:none}
+  header nav a.cta-btn{text-align:center;margin-top:10px}
+}
+@media(max-width:640px){
+  body{overflow-x:hidden}
+  .wrap{padding:0 18px}
+  .hrow{padding:12px 18px;gap:12px}
+  .brand{gap:10px}
+  .brand img.seal{width:42px;height:42px}
+  .brand .bname{font-size:17px}
+  .brand .bsub{font-size:8.5px;letter-spacing:1.6px}
+  .hero .wrap{padding-top:56px;padding-bottom:56px}
+  .hero h1{font-size:29px}
+  .hero p{font-size:16.5px}
+  .phead h1{font-size:27px}
+  section{padding:52px 0}
+  .util{font-size:11.5px}
+  .util .u-right{gap:14px}
 }
