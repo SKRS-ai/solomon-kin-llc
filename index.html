@@ -133,6 +133,42 @@
     </div>
   </div>
 </div>
+<!-- ============================================================
+     KIN YELLOW OSCILLATING AD UNIT — LEADERBOARD VARIANT
+     Compact strip for under-header / in-content breaks. Markup
+     only: the stylesheet, playlist and engine are loaded once
+     per page by the FOOTER unit snippet (adband.html) — every
+     page that carries a leaderboard also carries the footer
+     unit, whose <link>/<script> tags boot ALL .kyad instances
+     on the page (adband.js is multi-instance). If a leaderboard
+     is ever placed on a page WITHOUT the footer unit, add the
+     footer snippet's three asset tags + KYAD config to that
+     page as well. No per-variant config: window.KYAD is shared.
+     ============================================================ -->
+<aside class="kyad kyad--leaderboard" aria-label="Advertisement — The Solomon Kin Network, powered by Kin Yellow">
+  <span class="kyad-adlabel">Advertisement</span>
+  <div class="kyad-stage">
+    <a class="kyad-lockup" href="#" aria-label="">
+      <span class="kyad-logo"><img src="" alt=""></span>
+      <span class="kyad-lockuptext">
+        <span class="kyad-group"></span>
+        <span class="kyad-name"></span>
+        <span class="kyad-tag"></span>
+      </span>
+    </a>
+    <div class="kyad-media"></div>
+  </div>
+  <div class="kyad-progress" aria-hidden="true"><i></i></div>
+  <div class="kyad-ky">
+    <a class="kyad-ky-brand" href="https://kinyellow.com/" aria-label="Kin Yellow">
+      <span class="kyad-ky-chip"><img src="" alt="Kin Yellow logo"></span>
+      <span class="kyad-ky-powered">Powered by <strong>Kin Yellow</strong></span>
+    </a>
+    <a class="kyad-ky-cta" href="https://kinyellow.com/advertise">Advertise with Kin Yellow — Register your business</a>
+  </div>
+</aside>
+<!-- /KIN YELLOW AD UNIT — LEADERBOARD -->
+
 
 <div class="strip">
   <div class="wrap">
